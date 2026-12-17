@@ -5,104 +5,218 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Bulk Orders | LuthuliScents</title>
+  <meta name="description" content="Explore LuthuliScents bulk fragrance packages and ordering information.">
+  <link rel="stylesheet" href="css/style.css">
+
   <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #171411;
-      color: #f8f1e5;
+    .bulk-hero {
+      text-align: center;
+      padding: 65px 20px 45px;
+      background: linear-gradient(135deg, #FAF7F0, #F4F0E6);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .bulk-hero .label {
+      color: var(--gold);
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-size: 12px;
+    }
+
+    .bulk-hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      margin: 12px 0;
+    }
+
+    .bulk-hero p {
+      color: var(--muted);
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .bulk-section {
+      padding-top: 45px;
+      padding-bottom: 65px;
+    }
+
+    .bulk-heading {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .bulk-heading h2 {
+      font-size: 2rem;
+    }
+
+    .bulk-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 20px;
+    }
+
+    .bulk-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(31,27,20,.05);
+    }
+
+    .bulk-card h3 {
+      color: var(--gold);
+      font-size: 1.5rem;
+    }
+
+    .bulk-price {
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--ink-strong);
+      margin: 12px 0 4px;
+    }
+
+    .bulk-card p {
+      color: var(--muted);
+    }
+
+    .deposit {
+      border-top: 1px solid var(--line);
+      margin-top: 20px;
+      padding-top: 15px;
+      font-size: .95rem;
+    }
+
+    .bulk-info {
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 30px;
+      margin-top: 45px;
       text-align: center;
     }
-    header { padding: 35px 15px; }
-    h1 { color: #d6b477; letter-spacing: 3px; }
-    .intro { color: #d8cfc1; }
-    .container {
-      max-width: 850px;
-      margin: 25px auto;
-      padding: 20px;
+
+    .bulk-info p {
+      color: var(--muted);
+      line-height: 1.9;
     }
-    .prices {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 18px;
-    }
-    .card {
-      border: 1px solid #b99b68;
-      padding: 25px 12px;
-      border-radius: 10px;
-      background: #24201b;
-    }
-    .card h2 { color: #d6b477; }
-    .price { font-size: 25px; font-weight: bold; }
-    .order {
+
+    .bulk-button {
       display: inline-block;
-      background: #d6b477;
-      color: #171411;
-      padding: 15px 28px;
-      margin: 25px;
+      margin-top: 20px;
+      padding: 15px 30px;
       border-radius: 5px;
+      background: var(--gold);
+      color: white;
       text-decoration: none;
-      font-weight: bold;
+      font-weight: 600;
     }
-    .terms { line-height: 1.8; color: #d8cfc1; }
-    footer { padding: 25px; color: #b99b68; }
+
+    .bulk-button:hover {
+      background: var(--ink-strong);
+      color: white;
+    }
+
+    .bulk-note {
+      font-size: .9rem;
+      color: var(--muted);
+      margin-top: 15px;
+    }
   </style>
 </head>
-<body>
 
-<header>
-  <h1>LUTHULISCENTS</h1>
-  <p class="intro">Luxury Scents. Affordable Prices.</p>
-  <h2>Bulk Orders</h2>
-  <p>Enjoy special prices when you order in bulk!</p>
-</header>
+<body data-active="bulk">
 
-<main class="container">
-  <div class="prices">
-    <div class="card">
-      <h2>3 Bottles</h2>
-      <p class="price">R500</p>
-      <p>R166 each (approx.)</p>
+  <div id="site-header"></div>
+
+  <section class="bulk-hero">
+    <div class="label">LuthuliScents</div>
+    <h1>Bulk Orders</h1>
+    <p>
+      Enjoy affordable fragrance packages with special
+      bulk pricing. Grow your business with LuthuliScents.
+    </p>
+  </section>
+
+  <main class="container page">
+
+    <div class="bulk-heading">
+      <div class="label">Special Packages</div>
+      <h2>Our Bulk Prices</h2>
+      <p>Choose the package that works best for you.</p>
     </div>
 
-    <div class="card">
-      <h2>5 Bottles</h2>
-      <p class="price">R750</p>
-      <p>R150 each</p>
-    </div>
+    <section class="bulk-grid">
 
-    <div class="card">
-      <h2>10 Bottles</h2>
-      <p class="price">R1,400</p>
-      <p>R140 each</p>
-    </div>
+      <div class="bulk-card">
+        <h3>3 Bottles</h3>
+        <div class="bulk-price">R500</div>
+        <p>Approximately R166.67 each</p>
+        <div class="deposit">
+          50% deposit: <strong>R250</strong>
+        </div>
+      </div>
 
-    <div class="card">
-      <h2>20 Bottles</h2>
-      <p class="price">R2,600</p>
-      <p>R130 each</p>
-    </div>
-  </div>
+      <div class="bulk-card">
+        <h3>5 Bottles</h3>
+        <div class="bulk-price">R750</div>
+        <p>R150 each</p>
+        <div class="deposit">
+          50% deposit: <strong>R375</strong>
+        </div>
+      </div>
 
-  <h2 style="color:#d6b477;">How to Order</h2>
-  <div class="terms">
-    <p>1. Choose your preferred bulk package.</p>
-    <p>2. Pay 50% upfront to confirm your order.</p>
-    <p>3. Pay the remaining balance later.</p>
-    <p>4. Contact us to arrange your order.</p>
-  </div>
+      <div class="bulk-card">
+        <h3>10 Bottles</h3>
+        <div class="bulk-price">R1,400</div>
+        <p>R140 each</p>
+        <div class="deposit">
+          50% deposit: <strong>R700</strong>
+        </div>
+      </div>
 
-  <a class="order"
-     href="https://wa.me/27692380796?text=Hi%20LuthuliScents%2C%20I%20would%20like%20to%20place%20a%20bulk%20order."
-     target="_blank">
-     ORDER ON WHATSAPP
-  </a>
-</main>
+      <div class="bulk-card">
+        <h3>20 Bottles</h3>
+        <div class="bulk-price">R2,600</div>
+        <p>R130 each</p>
+        <div class="deposit">
+          50% deposit: <strong>R1,300</strong>
+        </div>
+      </div>
 
-<footer>
-  <p>Thank you for choosing LuthuliScents ❤️</p>
-</footer>
+    </section>
+
+    <section class="bulk-info">
+      <h2>How Bulk Ordering Works</h2>
+
+      <p>
+        1. Select your preferred bulk package.<br>
+        2. Contact us to confirm your order and fragrance preferences.<br>
+        3. Pay a 50% deposit to secure your order.<br>
+        4. Send proof of payment for verification.<br>
+        5. Pay the remaining balance as arranged.<br>
+        6. We arrange your shipment.
+      </p>
+
+      <a class="bulk-button"
+         href="https://wa.me/27692380796?text=Hello%20LuthuliScents%2C%20I%20am%20interested%20in%20placing%20a%20bulk%20order."
+         target="_blank"
+         rel="noopener">
+        ENQUIRE ON WHATSAPP
+      </a>
+
+      <p class="bulk-note">
+        Payment details and shipping arrangements will be confirmed directly with LuthuliScents.
+      </p>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/cart.js"></script>
 
 </body>
 </html>
+
