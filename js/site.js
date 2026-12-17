@@ -14,6 +14,7 @@
     { key: 'products', label: 'Products', href: 'products.html' },
     { key: 'contact', label: 'Contact', href: 'contact.html' },
     { key: 'track', label: 'Track order', href: 'track.html' },
+     { key: 'bulk', label: 'Bulk Orders', href: 'bulk.html' },
     { key: 'cart', label: 'Cart', href: 'cart.html' }
   ];
 
