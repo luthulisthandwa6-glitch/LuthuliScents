@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Bulk Orders | LuthuliScents</title>
-  <meta name="description" content="Explore LuthuliScents bulk fragrance packages and ordering information.">
+  <meta name="description" content="Choose your LuthuliScents bulk fragrance package and order online.">
   <link rel="stylesheet" href="css/style.css">
 
   <style>
@@ -35,8 +35,7 @@
     }
 
     .bulk-section {
-      padding-top: 45px;
-      padding-bottom: 65px;
+      padding: 45px 0 65px;
     }
 
     .bulk-heading {
@@ -75,51 +74,112 @@
       margin: 12px 0 4px;
     }
 
-    .bulk-card p {
-      color: var(--muted);
-    }
-
     .deposit {
       border-top: 1px solid var(--line);
       margin-top: 20px;
       padding-top: 15px;
-      font-size: .95rem;
     }
 
-    .bulk-info {
-      background: var(--bg-soft);
+    .order-box {
+      max-width: 700px;
+      margin: 45px auto;
+      padding: 30px;
+      background: #fff;
       border: 1px solid var(--line);
       border-radius: 12px;
-      padding: 30px;
-      margin-top: 45px;
-      text-align: center;
+      box-shadow: 0 8px 24px rgba(31,27,20,.05);
     }
 
-    .bulk-info p {
+    .order-box h2 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .order-box .intro {
+      text-align: center;
       color: var(--muted);
-      line-height: 1.9;
+      margin-bottom: 25px;
+    }
+
+    .order-box label {
+      display: block;
+      font-weight: 600;
+      margin: 16px 0 7px;
+    }
+
+    .order-box input,
+    .order-box select,
+    .order-box textarea {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: #fff;
+      font: inherit;
+      box-sizing: border-box;
+    }
+
+    .fragrance-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .fragrance-item {
+      background: var(--bg-soft);
+      padding: 12px;
+      border-radius: 8px;
+    }
+
+    .fragrance-item label {
+      margin-top: 0;
+      font-size: .9rem;
+    }
+
+    .order-total {
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+      margin-top: 25px;
+      line-height: 2;
+    }
+
+    .order-total strong {
+      color: var(--gold);
     }
 
     .bulk-button {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 15px 30px;
+      display: block;
+      width: 100%;
+      margin-top: 22px;
+      padding: 15px;
+      border: 0;
       border-radius: 5px;
       background: var(--gold);
       color: white;
       text-decoration: none;
       font-weight: 600;
+      cursor: pointer;
+      font-size: 1rem;
     }
 
     .bulk-button:hover {
       background: var(--ink-strong);
-      color: white;
     }
 
     .bulk-note {
-      font-size: .9rem;
+      text-align: center;
       color: var(--muted);
+      font-size: .9rem;
       margin-top: 15px;
+    }
+
+    @media(max-width: 480px) {
+      .order-box {
+        padding: 20px 15px;
+      }
     }
   </style>
 </head>
@@ -131,82 +191,90 @@
   <section class="bulk-hero">
     <div class="label">LuthuliScents</div>
     <h1>Bulk Orders</h1>
-    <p>
-      Enjoy affordable fragrance packages with special
-      bulk pricing. Grow your business with LuthuliScents.
-    </p>
+    <p>Enjoy affordable fragrance packages with special bulk pricing. Choose your favourite scents and create your own package.</p>
   </section>
 
   <main class="container page">
 
-    <div class="bulk-heading">
-      <div class="label">Special Packages</div>
-      <h2>Our Bulk Prices</h2>
-      <p>Choose the package that works best for you.</p>
-    </div>
-
-    <section class="bulk-grid">
-
-      <div class="bulk-card">
-        <h3>3 Bottles</h3>
-        <div class="bulk-price">R500</div>
-        <p>Approximately R166.67 each</p>
-        <div class="deposit">
-          50% deposit: <strong>R250</strong>
-        </div>
+    <section class="bulk-section">
+      <div class="bulk-heading">
+        <div class="label">Special Packages</div>
+        <h2>Our Bulk Prices</h2>
+        <p>Choose the package that works best for you.</p>
       </div>
 
-      <div class="bulk-card">
-        <h3>5 Bottles</h3>
-        <div class="bulk-price">R750</div>
-        <p>R150 each</p>
-        <div class="deposit">
-          50% deposit: <strong>R375</strong>
+      <div class="bulk-grid">
+        <div class="bulk-card">
+          <h3>3 Bottles</h3>
+          <div class="bulk-price">R500</div>
+          <p>R166.67 each</p>
+          <div class="deposit">50% deposit: <strong>R250</strong></div>
+        </div>
+
+        <div class="bulk-card">
+          <h3>5 Bottles</h3>
+          <div class="bulk-price">R750</div>
+          <p>R150 each</p>
+          <div class="deposit">50% deposit: <strong>R375</strong></div>
+        </div>
+
+        <div class="bulk-card">
+          <h3>10 Bottles</h3>
+          <div class="bulk-price">R1,400</div>
+          <p>R140 each</p>
+          <div class="deposit">50% deposit: <strong>R700</strong></div>
+        </div>
+
+        <div class="bulk-card">
+          <h3>20 Bottles</h3>
+          <div class="bulk-price">R2,600</div>
+          <p>R130 each</p>
+          <div class="deposit">50% deposit: <strong>R1,300</strong></div>
         </div>
       </div>
-
-      <div class="bulk-card">
-        <h3>10 Bottles</h3>
-        <div class="bulk-price">R1,400</div>
-        <p>R140 each</p>
-        <div class="deposit">
-          50% deposit: <strong>R700</strong>
-        </div>
-      </div>
-
-      <div class="bulk-card">
-        <h3>20 Bottles</h3>
-        <div class="bulk-price">R2,600</div>
-        <p>R130 each</p>
-        <div class="deposit">
-          50% deposit: <strong>R1,300</strong>
-        </div>
-      </div>
-
     </section>
 
-    <section class="bulk-info">
-      <h2>How Bulk Ordering Works</h2>
+    <section class="order-box">
+      <h2>Create Your Bulk Order</h2>
+      <p class="intro">Select your package and choose a fragrance for every bottle.</p>
 
-      <p>
-        1. Select your preferred bulk package.<br>
-        2. Contact us to confirm your order and fragrance preferences.<br>
-        3. Pay a 50% deposit to secure your order.<br>
-        4. Send proof of payment for verification.<br>
-        5. Pay the remaining balance as arranged.<br>
-        6. We arrange your shipment.
-      </p>
+      <form id="bulkForm">
 
-      <a class="bulk-button"
-         href="https://wa.me/27692380796?text=Hello%20LuthuliScents%2C%20I%20am%20interested%20in%20placing%20a%20bulk%20order."
-         target="_blank"
-         rel="noopener">
-        ENQUIRE ON WHATSAPP
-      </a>
+        <label for="package">1. Choose your package</label>
+        <select id="package" required>
+          <option value="">Select a package</option>
+          <option value="3">3 Bottles - R500</option>
+          <option value="5">5 Bottles - R750</option>
+          <option value="10">10 Bottles - R1,400</option>
+          <option value="20">20 Bottles - R2,600</option>
+        </select>
 
-      <p class="bulk-note">
-        Payment details and shipping arrangements will be confirmed directly with LuthuliScents.
-      </p>
+        <div id="fragranceArea"></div>
+
+        <div class="order-total">
+          <div>Total price: <strong id="total">R0</strong></div>
+          <div>50% deposit: <strong id="depositAmount">R0</strong></div>
+          <div>Remaining balance: <strong id="balance">R0</strong></div>
+        </div>
+
+        <label for="customerName">2. Your full name</label>
+        <input type="text" id="customerName" placeholder="Enter your name" required>
+
+        <label for="phone">3. Your phone number</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+        <label for="address">4. Delivery address</label>
+        <textarea id="address" rows="3" placeholder="Enter your delivery address" required></textarea>
+
+        <button type="submit" class="bulk-button">
+          PLACE ORDER ON WHATSAPP
+        </button>
+
+        <p class="bulk-note">
+          A 50% deposit secures your order. Payment and delivery arrangements will be confirmed on WhatsApp.
+        </p>
+
+      </form>
     </section>
 
   </main>
@@ -217,6 +285,138 @@
   <script src="js/site.js"></script>
   <script src="js/cart.js"></script>
 
+  <script>
+    const prices = {
+      3: 500,
+      5: 750,
+      10: 1400,
+      20: 2600
+    };
+
+    const fragrances = [
+      "Apple Blaze",
+      "Sweet Apple",
+      "Rosie"
+    ];
+
+    const packageSelect = document.getElementById("package");
+    const fragranceArea = document.getElementById("fragranceArea");
+
+    function money(amount) {
+      return "R" + amount.toLocaleString("en-ZA");
+    }
+
+    function updateTotal() {
+      const quantity = Number(packageSelect.value);
+      const total = prices[quantity] || 0;
+      const deposit = total / 2;
+
+      document.getElementById("total").textContent = money(total);
+      document.getElementById("depositAmount").textContent = money(deposit);
+      document.getElementById("balance").textContent = money(total - deposit);
+    }
+
+    packageSelect.addEventListener("change", function () {
+      const quantity = Number(this.value);
+
+      fragranceArea.innerHTML = "";
+
+      if (!quantity) {
+        updateTotal();
+        return;
+      }
+
+      const heading = document.createElement("h3");
+      heading.textContent = "2. Choose your fragrances";
+      fragranceArea.appendChild(heading);
+
+      const list = document.createElement("div");
+      list.className = "fragrance-list";
+
+      for (let i = 1; i <= quantity; i++) {
+        const item = document.createElement("div");
+        item.className = "fragrance-item";
+
+        const label = document.createElement("label");
+        label.textContent = "Bottle " + i;
+
+        const select = document.createElement("select");
+        select.required = true;
+        select.name = "fragrance" + i;
+
+        const first = document.createElement("option");
+        first.value = "";
+        first.textContent = "Choose fragrance";
+        select.appendChild(first);
+
+        fragrances.forEach(function (fragrance) {
+          const option = document.createElement("option");
+          option.value = fragrance;
+          option.textContent = fragrance;
+          select.appendChild(option);
+        });
+
+        item.appendChild(label);
+        item.appendChild(select);
+        list.appendChild(item);
+      }
+
+      fragranceArea.appendChild(list);
+      updateTotal();
+    });
+
+    document.getElementById("bulkForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const quantity = Number(packageSelect.value);
+
+      if (!quantity) {
+        alert("Please select a package.");
+        return;
+      }
+
+      const selections = Array.from(
+        fragranceArea.querySelectorAll("select")
+      );
+
+      if (selections.length !== quantity ||
+          selections.some(select => !select.value)) {
+        alert("Please choose a fragrance for every bottle.");
+        return;
+      }
+
+      const total = prices[quantity];
+      const deposit = total / 2;
+
+      const name = document.getElementById("customerName").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const address = document.getElementById("address").value.trim();
+
+      const fragranceSummary = selections.map(function (select, index) {
+        return "Bottle " + (index + 1) + ": " + select.value;
+      }).join("\n");
+
+      const message =
+        "Hello LuthuliScents! I would like to place a bulk order.\n\n" +
+        "Name: " + name + "\n" +
+        "Phone: " + phone + "\n" +
+        "Package: " + quantity + " bottles\n\n" +
+        "Fragrance selections:\n" + fragranceSummary + "\n\n" +
+        "Total: " + money(total) + "\n" +
+        "50% deposit: " + money(deposit) + "\n" +
+        "Remaining balance: " + money(total - deposit) + "\n\n" +
+        "Delivery address: " + address;
+
+      const whatsappURL =
+        "https://wa.me/27692380796?text=" + encodeURIComponent(message);
+
+      window.open(whatsappURL, "_blank");
+    });
+
+    updateTotal();
+  </script>
+
 </body>
 </html>
+
 
